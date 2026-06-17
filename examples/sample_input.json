@@ -1,0 +1,16 @@
+{
+  "description": "A local policy layer that blocks or requires approval for risky agent actions across shell, git, network, and file writes. Packaged as a cli so users can adopt it quickly.",
+  "limitations": [
+    "Generated MVP scaffold; it needs domain-specific fixtures before public launch.",
+    "No claim of 10K-star performance is made without launch data."
+  ],
+  "name": "Agent Permit CLI",
+  "success_metric": "User can run the included command and get a readiness report in under one minute.",
+  "tasks": [
+    {
+      "expected_output": "A clear pass/fail report with actionable gaps.",
+      "goal": "Policy file, command classifier, dry-run mode, audit log, and adapters for common agent CLIs.; single command, fixtures, JSON output, Markdown report.",
+      "id": "smoke-test"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "comparable_repos": [],
+  "launch_angle": "show a terminal demo with before/after output",
+  "one_day_mvp": "Policy file, command classifier, dry-run mode, audit log, and adapters for common agent CLIs.; single command, fixtures, JSON output, Markdown report.",
+  "opportunity_score": 72.5,
+  "parent_idea": "Agent Permit",
+  "promise": "A local policy layer that blocks or requires approval for risky agent actions across shell, git, network, and file writes. Packaged as a cli so users can adopt it quickly.",
+  "publish_gate": "must run locally with no paid services",
+  "rank": 5,
+  "repo_shape": "CLI",
+  "slug": "agent-permit-cli",
+  "theme": "Agent permissioning and action guardrails",
+  "title": "Agent Permit CLI",
+  "validation_query": "AI agent sandbox permissions",
+  "why_now": "Knowledge-only security skills are trending, but teams still lack practical guardrails for agents taking real actions."
+}

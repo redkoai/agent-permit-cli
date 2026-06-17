@@ -1,0 +1,12 @@
+[project]
+name = "agent-permit-cli"
+version = "0.1.0"
+description = "A local policy layer that blocks or requires approval for risky agent actions across shell, git, network, and file writes. Packaged as a cli so users can adopt it quickly."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+agent-permit-cli = "agent_permit_cli.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
